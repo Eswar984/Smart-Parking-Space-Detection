@@ -63,7 +63,7 @@ Smart-Parking-Space-Detection/
 Clone the repository:
 
 ```bash
-git clone https://github.com/Eswar984/Smart-Parking-Space-Detection.git
+git clone YOUR_GITHUB_REPOSITORY_URL
 cd Smart-Parking-Space-Detection
 ```
 
