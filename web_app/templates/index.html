@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Parking Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Parking System</h1>
+        <p>Intelligent Parking Space Monitoring Dashboard</p>
+    </header>
+
+    <main>
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Spaces</h3>
+                <p id="total">69</p>
+            </div>
+
+            <div class="stat-card available">
+                <h3>Available Spaces</h3>
+                <p id="free">--</p>
+            </div>
+
+            <div class="stat-card occupied">
+                <h3>Occupied Spaces</h3>
+                <p id="occupied">--</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Occupancy</h3>
+                <p id="occupancy">--%</p>
+            </div>
+
+        </section>
+
+        <section class="video-section">
+            <h2>Live Parking Monitoring</h2>
+            <p class="description">
+                Real-time parking detection using the existing video.
+            </p>
+
+            <img
+                id="parking-video"
+                src="/video_feed"
+                alt="Parking detection video"
+            >
+        </section>
+
+        <footer>
+            <p>Smart Parking Space Detection System | OpenCV</p>
+        </footer>
+    </main>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
